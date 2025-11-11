@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Engagement Campaign | Natasha Xavier</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .project-hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            text-align: center;
+            padding: 100px 20px 60px;
+        }
+
+        .project-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .project-meta {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .project-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .content-section {
+            margin-bottom: 60px;
+        }
+
+        .content-section h2 {
+            font-size: 2rem;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            border-left: 4px solid var(--primary-color);
+            padding-left: 20px;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .metric-card {
+            background: var(--bg-secondary);
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+
+        .metric-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .metric-value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .metric-label {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .challenge-list, .solution-list, .result-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .challenge-list li, .solution-list li, .result-list li {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 20px;
+            background: var(--bg-secondary);
+            border-radius: var(--radius-md);
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .challenge-list li i {
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+            margin-top: 3px;
+        }
+
+        .solution-list li i {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            margin-top: 3px;
+        }
+
+        .result-list li i {
+            color: var(--primary-color);
+            font-size: 1.2rem;
+            margin-top: 3px;
+        }
+
+        .tools-used {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .tool-badge {
+            background: var(--bg-tertiary);
+            color: var(--text-primary);
+            padding: 12px 24px;
+            border-radius: var(--radius-lg);
+            font-weight: 600;
+            transition: all var(--transition-fast);
+        }
+
+        .tool-badge:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 40px;
+            transition: all var(--transition-fast);
+        }
+
+        .back-link:hover {
+            gap: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="../index.html">Natasha Xavier</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div>
+            <h1>Social Media Engagement Campaign</h1>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto;">
+                Strategic social media initiative driving 25% engagement increase and 20% follower growth
+                for entertainment media production company
+            </p>
+            <div class="project-meta">
+                <div class="meta-item">
+                    <i class="fas fa-building"></i>
+                    <span>Pictures in Motion</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>April 2024 - Present</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>London, UK</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <div class="project-content">
+        <a href="../index.html#projects" class="back-link">
+            <i class="fas fa-arrow-left"></i>
+            Back to Portfolio
+        </a>
+
+        <!-- Overview -->
+        <section class="content-section">
+            <h2>Project Overview</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8; font-size: 1.05rem;">
+                As Social Media Marketing Intern at Pictures in Motion, I led a comprehensive social media
+                engagement campaign to increase brand visibility and audience interaction for TV show productions.
+                This project involved strategic content curation, cross-functional collaboration, and data-driven
+                optimization to achieve measurable growth across multiple platforms.
+            </p>
+        </section>
+
+        <!-- Key Metrics -->
+        <section class="content-section">
+            <h2>Key Results</h2>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">25%</div>
+                    <div class="metric-label">Engagement Increase</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">35%</div>
+                    <div class="metric-label">Interaction Growth</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">20%</div>
+                    <div class="metric-label">Follower Growth</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">100%</div>
+                    <div class="metric-label">On-Brand Content</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Challenges -->
+        <section class="content-section">
+            <h2>Challenges Faced</h2>
+            <ul class="challenge-list">
+                <li>
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <strong>Brand Voice Consistency:</strong> Needed to maintain consistent brand tone and
+                        customer-centric messaging across multiple social platforms while adapting to platform-specific
+                        best practices.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <strong>Cross-Functional Coordination:</strong> Required seamless collaboration with Production,
+                        Content, and PR teams to ensure timely and coordinated content releases, especially for TV show
+                        launches.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <strong>Performance Optimization:</strong> Needed to identify trends and actionable insights
+                        from complex analytics data to maximize profitability and engagement across all channels.
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Solutions -->
+        <section class="content-section">
+            <h2>Strategic Approach</h2>
+            <ul class="solution-list">
+                <li>
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <strong>Brand Alignment Framework:</strong> Developed comprehensive content guidelines ensuring
+                        all social media posts aligned with brand tone while maintaining customer-centric messaging,
+                        resulting in consistent voice across platforms.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <strong>Data-Driven Content Strategy:</strong> Implemented weekly and monthly performance
+                        reporting using Google Analytics and Hootsuite to identify top-performing content types,
+                        optimal posting times, and trending topics.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <strong>Cross-Team Collaboration System:</strong> Established regular sync meetings with
+                        Production, Content, and PR teams to coordinate content calendars, amplify press releases,
+                        and drive real-time engagement during TV show launches.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <strong>Multi-Platform Content Curation:</strong> Created platform-specific content strategies
+                        optimizing for each social network's unique audience behaviors and algorithmic preferences while
+                        maintaining cohesive brand storytelling.
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Implementation -->
+        <section class="content-section">
+            <h2>Implementation Process</h2>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg); margin: 20px 0;">
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Phase 1: Research & Strategy (Weeks 1-2)</h3>
+                <ul style="color: var(--text-secondary); line-height: 1.8;">
+                    <li>Conducted comprehensive audit of existing social media presence and performance</li>
+                    <li>Analyzed competitor strategies and industry best practices in entertainment marketing</li>
+                    <li>Developed brand voice guidelines and content pillars</li>
+                    <li>Created content calendar template and approval workflows</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg); margin: 20px 0;">
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Phase 2: Tool Setup & Integration (Week 3)</h3>
+                <ul style="color: var(--text-secondary); line-height: 1.8;">
+                    <li>Configured Google Analytics for enhanced social media tracking and attribution</li>
+                    <li>Set up Hootsuite dashboards for scheduling and monitoring across platforms</li>
+                    <li>Established KPI tracking systems and reporting templates</li>
+                    <li>Integrated collaboration tools for cross-functional team coordination</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg); margin: 20px 0;">
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Phase 3: Content Creation & Launch (Weeks 4-12)</h3>
+                <ul style="color: var(--text-secondary); line-height: 1.8;">
+                    <li>Curated and scheduled engaging multimedia content across all platforms</li>
+                    <li>Coordinated with Production team for behind-the-scenes content opportunities</li>
+                    <li>Collaborated with PR team to amplify press releases and TV show announcements</li>
+                    <li>Monitored real-time engagement and adjusted strategy based on performance data</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg); margin: 20px 0;">
+                <h3 style="color: var(--primary-color); margin-bottom: 20px;">Phase 4: Optimization & Scaling (Ongoing)</h3>
+                <ul style="color: var(--text-secondary); line-height: 1.8;">
+                    <li>Compiled weekly performance reports identifying trends and optimization opportunities</li>
+                    <li>A/B tested content formats, posting times, and messaging strategies</li>
+                    <li>Refined audience targeting based on engagement patterns and demographic data</li>
+                    <li>Scaled successful content types and phased out underperforming approaches</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Tools & Technologies -->
+        <section class="content-section">
+            <h2>Tools & Technologies Used</h2>
+            <div class="tools-used">
+                <span class="tool-badge"><i class="fas fa-chart-line"></i> Google Analytics</span>
+                <span class="tool-badge"><i class="fas fa-share-alt"></i> Hootsuite</span>
+                <span class="tool-badge"><i class="fab fa-facebook"></i> Facebook Business Manager</span>
+                <span class="tool-badge"><i class="fab fa-instagram"></i> Instagram Creator Studio</span>
+                <span class="tool-badge"><i class="fab fa-linkedin"></i> LinkedIn Marketing</span>
+                <span class="tool-badge"><i class="fab fa-twitter"></i> Twitter Analytics</span>
+                <span class="tool-badge"><i class="fas fa-palette"></i> Canva</span>
+                <span class="tool-badge"><i class="fas fa-video"></i> Adobe Premiere Rush</span>
+            </div>
+        </section>
+
+        <!-- Results & Impact -->
+        <section class="content-section">
+            <h2>Results & Business Impact</h2>
+            <ul class="result-list">
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>25% Engagement Rate Increase:</strong> Aligned content with brand voice and customer
+                        needs, resulting in significantly higher likes, comments, shares, and overall audience interaction.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>35% Boost in Audience Interaction:</strong> Strategic content curation and posting
+                        schedule optimization led to substantial increase in meaningful conversations and community
+                        engagement.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>20% Follower Growth in 3 Months:</strong> Consistent, high-quality content and strategic
+                        cross-promotion drove organic audience growth across all social platforms.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>Improved Cross-Functional Efficiency:</strong> Established streamlined workflows enabling
+                        Production, Content, and PR teams to collaborate effectively on time-sensitive campaigns.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>Data-Driven Decision Making:</strong> Weekly and monthly reporting enabled leadership
+                        to make informed strategic decisions about content investment and platform prioritization.
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Key Learnings -->
+        <section class="content-section">
+            <h2>Key Learnings & Takeaways</h2>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg);">
+                <ul style="color: var(--text-secondary); line-height: 1.8; list-style-position: inside;">
+                    <li style="margin-bottom: 15px;">
+                        <strong style="color: var(--text-primary);">Brand Consistency Drives Trust:</strong> Maintaining
+                        consistent brand voice while adapting to platform-specific formats significantly improved audience
+                        trust and engagement rates.
+                    </li>
+                    <li style="margin-bottom: 15px;">
+                        <strong style="color: var(--text-primary);">Cross-Functional Collaboration is Essential:</strong>
+                        Regular communication with Production, Content, and PR teams enabled coordinated campaigns that
+                        amplified reach and impact.
+                    </li>
+                    <li style="margin-bottom: 15px;">
+                        <strong style="color: var(--text-primary);">Data Analysis Informs Strategy:</strong> Leveraging
+                        analytics tools to identify trends and insights enabled continuous optimization and improved ROI.
+                    </li>
+                    <li style="margin-bottom: 15px;">
+                        <strong style="color: var(--text-primary);">Audience-First Content Wins:</strong> Prioritizing
+                        customer-centric messaging over promotional content resulted in higher engagement and organic growth.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <div style="text-align: center; margin-top: 60px; padding: 40px; background: var(--bg-secondary); border-radius: var(--radius-xl);">
+            <h3 style="color: var(--text-primary); margin-bottom: 20px;">Interested in similar results?</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 30px;">
+                Let's discuss how I can help drive engagement and growth for your brand.
+            </p>
+            <a href="../index.html#contact" class="btn btn-primary">
+                <span>Get In Touch</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Natasha Xavier. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>

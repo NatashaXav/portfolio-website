@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO & Lead Generation Campaign | Natasha Xavier</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .project-hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #ec4899, #8b5cf6);
+            color: white;
+            text-align: center;
+            padding: 100px 20px 60px;
+        }
+
+        .project-hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .project-meta {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .project-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 80px 20px;
+        }
+
+        .content-section {
+            margin-bottom: 60px;
+        }
+
+        .content-section h2 {
+            font-size: 2rem;
+            color: var(--text-primary);
+            margin-bottom: 20px;
+            border-left: 4px solid #ec4899;
+            padding-left: 20px;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .metric-card {
+            background: var(--bg-secondary);
+            padding: 30px;
+            border-radius: var(--radius-lg);
+            text-align: center;
+            box-shadow: var(--shadow-md);
+            transition: all var(--transition-normal);
+        }
+
+        .metric-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .metric-value {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ec4899;
+            margin-bottom: 10px;
+        }
+
+        .metric-label {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        .challenge-list, .solution-list, .result-list {
+            list-style: none;
+            margin: 20px 0;
+        }
+
+        .challenge-list li, .solution-list li, .result-list li {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding: 20px;
+            background: var(--bg-secondary);
+            border-radius: var(--radius-md);
+            border-left: 4px solid #ec4899;
+        }
+
+        .challenge-list li i {
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+            margin-top: 3px;
+        }
+
+        .solution-list li i {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            margin-top: 3px;
+        }
+
+        .result-list li i {
+            color: #ec4899;
+            font-size: 1.2rem;
+            margin-top: 3px;
+        }
+
+        .tools-used {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .tool-badge {
+            background: var(--bg-tertiary);
+            color: var(--text-primary);
+            padding: 12px 24px;
+            border-radius: var(--radius-lg);
+            font-weight: 600;
+            transition: all var(--transition-fast);
+        }
+
+        .tool-badge:hover {
+            background: #ec4899;
+            color: white;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: #ec4899;
+            font-weight: 600;
+            margin-bottom: 40px;
+            transition: all var(--transition-fast);
+        }
+
+        .back-link:hover {
+            gap: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="../index.html">Natasha Xavier</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Project Hero -->
+    <section class="project-hero">
+        <div>
+            <h1>SEO & Lead Generation Campaign</h1>
+            <p style="font-size: 1.2rem; max-width: 800px; margin: 0 auto;">
+                Strategic SEO optimization and multi-channel marketing driving 450+ leads and 12% increase
+                in organic traffic for advertising agency clients
+            </p>
+            <div class="project-meta">
+                <div class="meta-item">
+                    <i class="fas fa-building"></i>
+                    <span>Grey Apple Advertising</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Feb 2022 - Feb 2023</span>
+                </div>
+                <div class="meta-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Remote</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Content -->
+    <div class="project-content">
+        <a href="../index.html#projects" class="back-link">
+            <i class="fas fa-arrow-left"></i>
+            Back to Portfolio
+        </a>
+
+        <!-- Overview -->
+        <section class="content-section">
+            <h2>Project Overview</h2>
+            <p style="color: var(--text-secondary); line-height: 1.8; font-size: 1.05rem;">
+                As Marketing Analyst at Grey Apple Advertising, I led comprehensive SEO optimization and lead
+                generation initiatives combining technical SEO, content strategy, and multi-channel marketing.
+                The project encompassed website optimization, event marketing, brand content creation, and targeted
+                CRM campaigns to drive measurable business growth for diverse advertising clients.
+            </p>
+        </section>
+
+        <!-- Key Metrics -->
+        <section class="content-section">
+            <h2>Key Results</h2>
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-value">450+</div>
+                    <div class="metric-label">New Leads Generated</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">12%</div>
+                    <div class="metric-label">Lead Increase from SEO</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">15%</div>
+                    <div class="metric-label">Brand Sentiment Improvement</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">25%</div>
+                    <div class="metric-label">Customer Engagement Boost</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">20%</div>
+                    <div class="metric-label">Customer Satisfaction Growth</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-value">15%</div>
+                    <div class="metric-label">Sales Increase (6 months)</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Challenges -->
+        <section class="content-section">
+            <h2>Challenges Faced</h2>
+            <ul class="challenge-list">
+                <li>
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <strong>Competitive Keyword Rankings:</strong> Clients faced intense competition for high-value
+                        keywords in saturated markets, requiring strategic SEO approaches to improve visibility without
+                        massive budgets.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <strong>Multi-Channel Attribution:</strong> Tracking ROI across media branding events, digital
+                        campaigns, and OOH advertising presented complex attribution challenges requiring sophisticated
+                        analytics setup.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <strong>Brand Consistency Across Channels:</strong> Maintaining cohesive brand messaging across
+                        digital, physical (OOH), and event marketing required careful coordination and content governance.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <div>
+                        <strong>Lead Quality vs. Quantity:</strong> Balancing high lead volume from events with lead
+                        quality to ensure sales team efficiency and conversion rates.
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Solutions -->
+        <section class="content-section">
+            <h2>Strategic Approach</h2>
+            <ul class="solution-list">
+                <li>
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <strong>Comprehensive SEO Strategy:</strong> Conducted in-depth keyword research using SEMrush,
+                        identifying long-tail opportunities with lower competition. Improved top 10 keywords by average
+                        of 3 positions within 12 months through on-page optimization, technical SEO improvements, and
+                        strategic link building.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <strong>Strategic Event Marketing:</strong> Planned and executed three high-impact media branding
+                        events with targeted market trend analysis. Each event generated average of 150 qualified leads
+                        through pre-event promotion, engaging on-site experiences, and strategic follow-up campaigns.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <strong>Integrated Content Creation:</strong> Managed creation of brand-aligned digital and
+                        out-of-home (OOH) content ensuring consistent messaging across all touchpoints. This cohesive
+                        approach improved brand sentiment by 15% and customer satisfaction by 20%.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <strong>CRM-Powered Campaigns:</strong> Created and executed targeted marketing campaigns using
+                        CRM tools for audience segmentation and personalization. This data-driven approach increased
+                        customer engagement by 25% and contributed to 15% sales boost over six months.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-lightbulb"></i>
+                    <div>
+                        <strong>Data-Driven Market Research:</strong> Conducted thorough market research and competitive
+                        analysis using Google Analytics, SEMrush, and Statista to inform strategic decisions and identify
+                        untapped opportunities.
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Implementation -->
+        <section class="content-section">
+            <h2>Implementation Process</h2>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg); margin: 20px 0;">
+                <h3 style="color: #ec4899; margin-bottom: 20px;">Phase 1: Audit & Strategy Development (Month 1)</h3>
+                <ul style="color: var(--text-secondary); line-height: 1.8;">
+                    <li>Comprehensive SEO audit identifying technical issues and optimization opportunities</li>
+                    <li>Keyword gap analysis comparing client performance against top competitors</li>
+                    <li>Market research using Statista and SEMrush to identify industry trends</li>
+                    <li>Development of integrated marketing strategy spanning SEO, events, content, and CRM</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg); margin: 20px 0;">
+                <h3 style="color: #ec4899; margin-bottom: 20px;">Phase 2: SEO Optimization (Months 2-12)</h3>
+                <ul style="color: var(--text-secondary); line-height: 1.8;">
+                    <li>On-page optimization including meta tags, content structure, and internal linking</li>
+                    <li>Technical SEO improvements: site speed, mobile optimization, schema markup</li>
+                    <li>Content creation targeting identified keyword opportunities</li>
+                    <li>Monthly tracking and reporting of keyword rankings and organic traffic growth</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg); margin: 20px 0;">
+                <h3 style="color: #ec4899; margin-bottom: 20px;">Phase 3: Event Marketing Execution (Months 3, 6, 9)</h3>
+                <ul style="color: var(--text-secondary); line-height: 1.8;">
+                    <li>Event planning incorporating market trend analysis and target audience insights</li>
+                    <li>Multi-channel promotion: email campaigns, social media, digital advertising</li>
+                    <li>On-site lead capture systems and engagement activations</li>
+                    <li>Post-event nurture campaigns converting attendees to qualified leads</li>
+                </ul>
+            </div>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg); margin: 20px 0;">
+                <h3 style="color: #ec4899; margin-bottom: 20px;">Phase 4: Content & CRM Campaigns (Ongoing)</h3>
+                <ul style="color: var(--text-secondary); line-height: 1.8;">
+                    <li>Brand-aligned digital and OOH content creation maintaining consistent messaging</li>
+                    <li>CRM segmentation based on behavior, demographics, and engagement patterns</li>
+                    <li>Targeted email campaigns with personalized messaging and offers</li>
+                    <li>Continuous testing and optimization based on Google Analytics insights</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Tools & Technologies -->
+        <section class="content-section">
+            <h2>Tools & Technologies Used</h2>
+            <div class="tools-used">
+                <span class="tool-badge"><i class="fas fa-search"></i> SEMrush</span>
+                <span class="tool-badge"><i class="fas fa-chart-line"></i> Google Analytics</span>
+                <span class="tool-badge"><i class="fas fa-database"></i> Statista</span>
+                <span class="tool-badge"><i class="fas fa-users"></i> CRM Software</span>
+                <span class="tool-badge"><i class="fas fa-chart-bar"></i> Google Search Console</span>
+                <span class="tool-badge"><i class="fas fa-envelope"></i> Email Marketing Platform</span>
+                <span class="tool-badge"><i class="fas fa-palette"></i> Canva</span>
+                <span class="tool-badge"><i class="fas fa-ad"></i> Google Ads</span>
+            </div>
+        </section>
+
+        <!-- Results & Impact -->
+        <section class="content-section">
+            <h2>Results & Business Impact</h2>
+            <ul class="result-list">
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>450+ High-Quality Leads:</strong> Three strategic media branding events generated average
+                        of 150 qualified leads each through targeted market analysis and engaging experiences.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>Top 10 Keywords Improved 3 Positions:</strong> Systematic SEO optimization within 12
+                        months led to 12% increase in organic leads, providing sustainable long-term traffic growth.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>15% Brand Sentiment Improvement:</strong> Cohesive content strategy across digital and
+                        OOH channels strengthened brand perception and customer affinity.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>20% Customer Satisfaction Boost:</strong> Brand-aligned messaging and improved customer
+                        experience across touchpoints significantly enhanced satisfaction scores.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>25% Engagement Increase via CRM:</strong> Targeted, personalized campaigns dramatically
+                        improved customer interaction rates and campaign response.
+                    </div>
+                </li>
+                <li>
+                    <i class="fas fa-check-circle"></i>
+                    <div>
+                        <strong>15% Sales Growth in 6 Months:</strong> Integrated marketing approach combining SEO,
+                        events, content, and CRM campaigns directly contributed to measurable revenue increase.
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Key Learnings -->
+        <section class="content-section">
+            <h2>Key Learnings & Takeaways</h2>
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: var(--radius-lg);">
+                <ul style="color: var(--text-secondary); line-height: 1.8; list-style-position: inside;">
+                    <li style="margin-bottom: 15px;">
+                        <strong style="color: var(--text-primary);">Integrated Strategies Win:</strong> Combining SEO,
+                        events, content, and CRM created synergistic effects that amplified results beyond individual
+                        channel performance.
+                    </li>
+                    <li style="margin-bottom: 15px;">
+                        <strong style="color: var(--text-primary);">Long-Tail SEO Provides Quick Wins:</strong> Targeting
+                        specific, lower-competition keywords delivered faster results while building foundation for
+                        competitive keyword rankings.
+                    </li>
+                    <li style="margin-bottom: 15px;">
+                        <strong style="color: var(--text-primary);">Events Drive Qualified Leads:</strong> Well-planned
+                        industry events with strategic follow-up consistently generated high-quality leads with strong
+                        conversion potential.
+                    </li>
+                    <li style="margin-bottom: 15px;">
+                        <strong style="color: var(--text-primary);">Data-Driven Personalization Matters:</strong>
+                        CRM-powered segmentation and personalization significantly outperformed generic broadcast campaigns.
+                    </li>
+                    <li style="margin-bottom: 15px;">
+                        <strong style="color: var(--text-primary);">Brand Consistency Builds Trust:</strong> Maintaining
+                        cohesive messaging across all channels—digital, physical, and experiential—strengthened brand
+                        perception and customer loyalty.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <div style="text-align: center; margin-top: 60px; padding: 40px; background: var(--bg-secondary); border-radius: var(--radius-xl);">
+            <h3 style="color: var(--text-primary); margin-bottom: 20px;">Need help with SEO and lead generation?</h3>
+            <p style="color: var(--text-secondary); margin-bottom: 30px;">
+                Let's discuss how I can help drive organic growth and qualified leads for your business.
+            </p>
+            <a href="../index.html#contact" class="btn btn-primary">
+                <span>Get In Touch</span>
+                <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Natasha Xavier. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
